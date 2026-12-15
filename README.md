@@ -1,7 +1,7 @@
 Free, local, open-source mental-maths trainers. First module: **80 in 8**. More trainers and games will be added one by one.
 Everything runs on your machine; nothing is uploaded.
 
-Download it raw on your pc/laptop and follow the following steps to run without internet. 
+Download the zip on your pc/laptop and follow the following steps to run without internet. 
 
 ```
 npm install
