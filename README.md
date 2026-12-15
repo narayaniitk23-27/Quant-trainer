@@ -11,6 +11,6 @@ npm run build      # one self-contained file: apps/web/dist/index.html (double-c
 ```
 
 - `packages/core` - question generation, answer checking, config (no UI)
-- `apps/web` - React UI. Desktop .exe (Tauri) comes later.
+- `apps/web` - React UI.
 
-80 in 8 rules: +1 correct, -1 wrong, skips allowed (0). Fractions are answered as lowest-terms `p/q`. Questions are freshly random every run.
+80 in 8 rules: +1 correct, -1 wrong, skips allowed (0). Fractions are answered as lowest-terms `p/q`. Questions are random every time you refresh or restart.
