@@ -1,0 +1,11 @@
+{
+  "name": "quant-trainers",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "npm run dev -w @qt/web",
+    "build": "npm run build -w @qt/web",
+    "test": "npm run test -w @qt/core",
+    "typecheck": "npm run typecheck -w @qt/core && npm run typecheck -w @qt/web"
+  }
+}
