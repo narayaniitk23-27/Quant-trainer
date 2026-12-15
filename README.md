@@ -1,6 +1,6 @@
 # Quant-trainer
 
-Free, offline practice for the mental-maths tests trading firms use. No account, no ads, no install. Nothing leaves your computer.
+Free, offline practice for the mental-maths tests trading firms use with result storing option (locally!). No account, no ads, no install. Nothing leaves your computer.
 
 **Play:** download `80in8.html` from the [latest release](../../releases/latest) and double-click it. It opens in your browser and works with no internet.
 
